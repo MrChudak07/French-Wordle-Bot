@@ -1,0 +1,1 @@
+This is French Wordle Bot. Made for "Go French" discord server.
